@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تصفح كوليكشن Tres الكامل لأزياء الشارع العصرية. تيشرتات جرافيك أوفرسايز، سويت بانتس، كارجو وكابات بأسلوب الشارع المميز.">
+  <title>متجر TRES | كوليكشن أزياء الشارع الكامل</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="page-shop">
+
+  <!-- Header / Navigation -->
+  <header class="header" id="main-header">
+    <div class="container">
+      <div class="tres-logo-container" onclick="window.location.href='index.html'" id="header-logo">
+        <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="32" r="8" />
+          <line x1="30" y1="46" x2="30" y2="80" />
+          <circle cx="50" cy="20" r="9" />
+          <line x1="50" y1="34" x2="50" y2="80" />
+          <circle cx="70" cy="32" r="8" />
+          <line x1="70" y1="46" x2="70" y2="80" />
+          <line x1="20" y1="80" x2="80" y2="80" />
+        </svg>
+        <span class="tres-logo-text">TRES<span>.</span></span>
+      </div>
+      
+      <nav class="nav-menu" id="navigation-menu">
+        <a href="index.html" class="nav-link" id="nav-link-home">الرئيسية</a>
+        <a href="shop.html" class="nav-link active" id="nav-link-shop">الكوليكشن</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="nav-btn theme-toggle-btn" id="btn-theme-toggle" aria-label="تغيير المظهر">🌓</button>
+        <a href="#" class="nav-btn cart-toggle-btn" id="btn-cart-toggle" aria-label="حقيبة التسوق">
+          👜
+          <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+        <button class="mobile-toggle" id="btn-mobile-menu" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Shop Hero Section -->
+  <section class="section section-bg" style="padding: 140px 0 50px 0; text-align: center; border-bottom: var(--border-thick);" id="shop-banner">
+    <div class="container">
+      <h1 style="font-size: 3.5rem; margin-bottom: 8px; font-family:var(--font-english-title); letter-spacing:-1px;">THE COLLECTION</h1>
+      <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto; font-weight:500;">تصفح القطع الحصرية المصممة بأيدي أصدقاء ومصنعة في مصر بخامات فخمة وثقيلة.</p>
+    </div>
+  </section>
+
+  <!-- Shop Main Content -->
+  <section class="section" style="padding-top: 40px;" id="shop-main-section">
+    <div class="container">
+      
+      <!-- Mobile Filter Button -->
+      <div class="mobile-filter-bar" id="mobile-filter-toolbar">
+        <button class="btn btn-outline" id="btn-toggle-filters-mobile" style="width: 100%; font-size: 0.9rem;">تصفية وتصنيف المنتجات</button>
+      </div>
+
+      <div class="shop-layout">
+        
+        <!-- Sidebar Filters -->
+        <aside class="shop-filters" id="sidebar-filters">
+          
+          <!-- Category Filter -->
+          <div class="filter-section" id="filter-sec-category">
+            <h3 class="filter-title">القسم</h3>
+            <div class="filter-list">
+              <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox filter-category-checkbox" value="Hoodies" id="cb-cat-hoodies">
+                هوديز وسويت شيرتات
+              </label>
+              <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox filter-category-checkbox" value="Tees" id="cb-cat-tees">
+                تيشرتات أوفرسايز
+              </label>
+              <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox filter-category-checkbox" value="Pants" id="cb-cat-pants">
+                كارجو وسويت بانتس
+              </label>
+              <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox filter-category-checkbox" value="Accessories" id="cb-cat-accessories">
+                الإكسسوارات
+              </label>
+            </div>
+          </div>
+          
+          <!-- Sizes Filter -->
+          <div class="filter-section" id="filter-sec-size">
+            <h3 class="filter-title">المقاس</h3>
+            <div class="filter-sizes-grid">
+              <button class="size-filter-btn" data-size="S" id="btn-f-size-s">S</button>
+              <button class="size-filter-btn" data-size="M" id="btn-f-size-m">M</button>
+              <button class="size-filter-btn" data-size="L" id="btn-f-size-l">L</button>
+              <button class="size-filter-btn" data-size="XL" id="btn-f-size-xl">XL</button>
+              <button class="size-filter-btn" data-size="XXL" id="btn-f-size-xxl">XXL</button>
+            </div>
+          </div>
+          
+          <!-- Colors Filter -->
+          <div class="filter-section" id="filter-sec-color">
+            <h3 class="filter-title">الألوان</h3>
+            <div class="filter-color-swatches">
+              <button class="color-swatch-btn" style="background-color: #161618;" data-color="Charcoal Black" title="أسود فحمي" id="btn-f-col-charcoal"></button>
+              <button class="color-swatch-btn" style="background-color: #0b0b0c;" data-color="Midnight Black" title="أسود داكن" id="btn-f-col-midnight"></button>
+              <button class="color-swatch-btn" style="background-color: #f2f2f7;" data-color="Creamy White" title="أبيض كريمي" id="btn-f-col-cream"></button>
+              <button class="color-swatch-btn" style="background-color: #ffffff;" data-color="Pure White" title="أبيض ناصع" id="btn-f-col-white"></button>
+              <button class="color-swatch-btn" style="background-color: #2b2b2b;" data-color="Washed Black" title="أسود مغسول" id="btn-f-col-washedblack"></button>
+              <button class="color-swatch-btn" style="background-color: #c2b29a;" data-color="Sand Beige" title="كاكي رملي" id="btn-f-col-sand"></button>
+              <button class="color-swatch-btn" style="background-color: #c48b71;" data-color="Terracotta" title="طمي نيل" id="btn-f-col-terracotta"></button>
+              <button class="color-swatch-btn" style="background-color: #7a8267;" data-color="Sage Olive" title="زيتوني هادئ" id="btn-f-col-olive"></button>
+              <button class="color-swatch-btn" style="background-color: #223c2a;" data-color="Forest Green" title="أخضر الغابة" id="btn-f-col-green"></button>
+              <button class="color-swatch-btn" style="background-color: #8e897e;" data-color="Heather Gray" title="رمادي ميلانج" id="btn-f-col-gray"></button>
+            </div>
+          </div>
+
+          <button class="btn btn-outline" onclick="resetAllFilters()" style="margin-top: 10px; font-size: 0.9rem;" id="btn-reset-filters-sidebar">إعادة تعيين الفلاتر</button>
+        </aside>
+
+        <!-- Product Grid and Controls -->
+        <main class="shop-content" id="main-shop-content">
+          
+          <!-- Search & Sorting Controls -->
+          <div class="shop-controls" id="shop-controls-bar">
+            <div class="results-count" id="results-count-display">
+              عُثر على <span id="results-count-val" style="font-weight:700; font-family:var(--font-english-body); color:var(--accent-neon);">0</span> قطعة
+            </div>
+            
+            <div style="display:flex; gap:15px; align-items:center; flex-wrap: wrap;">
+              <input type="text" placeholder="ابحث في الكوليكشن..." class="coupon-input" style="width:200px; padding:8px 16px; margin:0; background-color:var(--bg-secondary); border-color:var(--bg-tertiary);" id="shop-search">
+              
+              <div class="sort-select-wrapper" id="sort-dropdown-wrapper">
+                <select class="sort-select" id="sort-select" aria-label="ترتيب القطع">
+                  <option value="default">الترتيب الافتراضي</option>
+                  <option value="price-asc">السعر: من الأقل للأعلى</option>
+                  <option value="price-desc">السعر: من الأعلى للأقل</option>
+                  <option value="rating">الأعلى تقييماً</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Grid of Products -->
+          <div class="products-grid" id="shop-products-grid">
+            <!-- Loaded dynamically by app.js -->
+          </div>
+          
+        </main>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer-container">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">حقيبة التسوق (<span class="cart-count">0</span>)</h3>
+      <button class="btn-close-cart" id="btn-close-cart-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    
+    <div class="cart-drawer-items" id="cart-drawer-items-list">
+      <!-- Items dynamically populated -->
+    </div>
+    
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span class="cart-subtotal-label">المجموع الفرعي:</span>
+        <span class="cart-subtotal-val" id="cart-drawer-subtotal">0 ج.م</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary cart-drawer-checkout-btn" id="btn-drawer-checkout">تأكيد المشتريات والدفع</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="tres-logo-container" id="footer-logo">
+            <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="32" r="8" />
+              <line x1="30" y1="46" x2="30" y2="80" />
+              <circle cx="50" cy="20" r="9" />
+              <line x1="50" y1="34" x2="50" y2="80" />
+              <circle cx="70" cy="32" r="8" />
+              <line x1="70" y1="46" x2="70" y2="80" />
+              <line x1="20" y1="80" x2="80" y2="80" />
+            </svg>
+            <span class="tres-logo-text">TRES<span>.</span></span>
+          </div>
+          <p class="footer-about-text">علامة تجارية مستقلة لأزياء الشارع تمثل الترابط والصداقة. تصاميم جرافيك مميزة وأقمشة قطنية ثقيلة تناسب أسلوبك العصري.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">التسوق</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html" class="footer-link">جميع القطع</a></li>
+            <li><a href="shop.html" class="footer-link">الهوديز</a></li>
+            <li><a href="shop.html" class="footer-link">التيشرتات</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">الدعم والمعلومات</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">سياسة الاستبدال والاسترجاع</a></li>
+            <li><a href="#" class="footer-link">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">انضم لعائلتنا</h4>
+          <p class="footer-newsletter-text">اشترك لتصلك إشعارات إطلاق دفعات الملابس القادمة (Drops) الحصرية للبراند.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('تم اشتراكك بنجاح في النشرة!'); this.reset();" id="form-newsletter">
+            <input type="email" placeholder="بريدك الإلكتروني" class="newsletter-input" required id="newsletter-email">
+            <button type="submit" class="newsletter-btn" id="btn-newsletter-submit">انضم</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 براند TRES لأزياء الشارع. جميع الحقوق محفوظة.</p>
+        <p>صنع بكل فخر وبأيدي أصدقاء في مصر 🇪🇬</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

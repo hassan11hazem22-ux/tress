@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tres - متجر ملابس الشارع العصرية والأوفرسايز في مصر. هوديز ثقيلة، تيشرتات جرافيك، وبناطيل كارجو بأعلى خامات القطن المصري وتأكيد فوري عبر الواتساب.">
+  <title>TRES | أزياء الشارع المصرية العصرية</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="page-home">
+
+  <!-- Header / Navigation -->
+  <header class="header" id="main-header">
+    <div class="container">
+      <div class="tres-logo-container" onclick="window.location.href='index.html'" id="header-logo">
+        <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <!-- Logo representing three friends standing together -->
+          <circle cx="30" cy="32" r="8" />
+          <line x1="30" y1="46" x2="30" y2="80" />
+          
+          <circle cx="50" cy="20" r="9" />
+          <line x1="50" y1="34" x2="50" y2="80" />
+          
+          <circle cx="70" cy="32" r="8" />
+          <line x1="70" y1="46" x2="70" y2="80" />
+          
+          <line x1="20" y1="80" x2="80" y2="80" />
+        </svg>
+        <span class="tres-logo-text">TRES<span>.</span></span>
+      </div>
+      
+      <nav class="nav-menu" id="navigation-menu">
+        <a href="index.html" class="nav-link active" id="nav-link-home">الرئيسية</a>
+        <a href="shop.html" class="nav-link" id="nav-link-shop">الكوليكشن</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="nav-btn theme-toggle-btn" id="btn-theme-toggle" aria-label="تغيير المظهر">🌓</button>
+        <a href="#" class="nav-btn cart-toggle-btn" id="btn-cart-toggle" aria-label="حقيبة التسوق">
+          👜
+          <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+        <button class="mobile-toggle" id="btn-mobile-menu" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-banner">
+    <div class="hero-bg" style="background-image: url('assets/images/hero-bg.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-subtitle">DROP 1 / الدفعة الأولى</span>
+        <h1 class="hero-title">صُنعت لتلفت <span>الأنظار.</span></h1>
+        <p class="hero-desc">تصاميم أوفرسايز جريئة وبسيطة بوزن ثقيل ومصنعة بالكامل من القطن المصري الفاخر. قطع فريدة تمثل أسلوب حياة الشارع المعاصر.</p>
+        <div class="btn-group">
+          <a href="shop.html" class="btn btn-primary" id="btn-hero-shop">تسوق القطع الحصرية</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success order Toast Banner if redirected back from checkout -->
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('status') === 'success') {
+      document.write(`
+        <div style="background-color: var(--accent-neon); color: var(--black); text-align: center; padding: 15px; font-weight: 800; font-size: 1.1rem; position: sticky; top: var(--header-height); z-index: 998; box-shadow: var(--box-shadow-neon);" id="success-toast">
+          ⚡ تم تحويلك للواتساب لإرسال الطلب! شكراً لتسوقك من Tres.
+        </div>
+      `);
+      // Hide after 6 seconds
+      setTimeout(() => {
+        const toast = document.getElementById('success-toast');
+        if (toast) toast.style.display = 'none';
+      }, 6000);
+    }
+  </script>
+
+  <!-- Collections Showcase Grid -->
+  <section class="section" id="collections-showcase">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">المجموعات</span>
+        <h2 class="section-title">اختر القطعة المناسبة لك</h2>
+      </div>
+      
+      <div class="collections-grid">
+        <!-- Collection Card 1 -->
+        <div class="collection-card" onclick="window.location.href='shop.html'" id="card-col-hoodies">
+          <div class="collection-img" style="background: url('assets/images/classic-hoodie.png') center/cover;"></div>
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <h3 class="collection-title">هوديز وسويت شيرتات</h3>
+            <span class="collection-link">عرض التشكيلة ←</span>
+          </div>
+        </div>
+        
+        <!-- Collection Card 2 -->
+        <div class="collection-card" onclick="window.location.href='shop.html'" id="card-col-tees">
+          <div class="collection-img" style="background: url('assets/images/friends-tee.png') center/cover;"></div>
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <h3 class="collection-title">تيشرتات أوفرسايز</h3>
+            <span class="collection-link">عرض التشكيلة ←</span>
+          </div>
+        </div>
+        
+        <!-- Collection Card 3 -->
+        <div class="collection-card" onclick="window.location.href='shop.html'" id="card-col-pants">
+          <div class="collection-img" style="background: url('assets/images/cargo-pants.png') center/cover;"></div>
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <h3 class="collection-title">كارجو وسويت بانتس</h3>
+            <span class="collection-link">عرض التشكيلة ←</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Best Sellers -->
+  <section class="section section-bg" id="best-sellers-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">الأكثر طلباً</span>
+        <h2 class="section-title">القطع المفضلة في شوارعنا</h2>
+      </div>
+      
+      <div class="products-grid" id="best-sellers-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+      
+      <div style="text-align: center; margin-top: 50px;">
+        <a href="shop.html" class="btn btn-outline" id="btn-view-all-shop">مشاهدة الكوليكشن بالكامل</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Identity Values -->
+  <section class="section" id="brand-values-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">جودة Tres</span>
+        <h2 class="section-title">لا نساوم على الجودة والوزن</h2>
+      </div>
+      
+      <div class="values-container">
+        <!-- Value 1 -->
+        <div class="value-item" id="value-heavyweight">
+          <div class="value-icon">⚡</div>
+          <h3 class="value-title">أوزان أقمشة ثقيلة (Heavyweight)</h3>
+          <p class="value-desc">نصنع هودياتنا بوزن 400 GSM وتيشرتاتنا بوزن 240 GSM لتضمن القصة المستقيمة والهدلة الفخمة التي يبحث عنها عشاق أزياء الشارع.</p>
+        </div>
+        
+        <!-- Value 2 -->
+        <div class="value-item" id="value-local">
+          <div class="value-icon">🇪🇬</div>
+          <h3 class="value-title">صناعة مصرية 100٪</h3>
+          <p class="value-desc">نستخدم أجود أنواع خيوط القطن المصري طويل التيلة الممشط، ونحيك قطعنا بفخر في ورش متخصصة ومبدعة في القاهرة.</p>
+        </div>
+        
+        <!-- Value 3 -->
+        <div class="value-item" id="value-friends">
+          <div class="value-icon">🖤</div>
+          <h3 class="value-title">تلاتة صحاب ورؤية واحدة</h3>
+          <p class="value-desc">تأسست Tres بروح الصداقة والترابط. كل قطعة نصممها تعبر عن القرب والشغف المشترك لخلق كوليكشن يتحدث بلغة الشباب الحقيقية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer-container">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">حقيبة التسوق (<span class="cart-count">0</span>)</h3>
+      <button class="btn-close-cart" id="btn-close-cart-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    
+    <div class="cart-drawer-items" id="cart-drawer-items-list">
+      <!-- Items dynamically populated -->
+    </div>
+    
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span class="cart-subtotal-label">المجموع الفرعي:</span>
+        <span class="cart-subtotal-val" id="cart-drawer-subtotal">0 ج.م</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary cart-drawer-checkout-btn" id="btn-drawer-checkout">تأكيد المشتريات والدفع</a>
+    </div>
+  </div>
+
+  <!-- Testimonials & Reviews Section -->
+  <section class="section section-bg" id="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">آراء عملائنا</span>
+        <h2 class="section-title">ثقة المئات في شوارع مصر</h2>
+      </div>
+      
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"بجد الهودي خرافة! الوزن 400 GSM حقيقي والتقفيل نضيف جداً ومبيكشش بعد الغسيل. والهدلة بتاعته مظبوطة بالظبط زي البراندات العالمية."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ع</div>
+            <div class="author-meta">
+              <h4 class="author-name">عمر م.</h4>
+              <span class="author-location">القاهرة</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"التيشرت الأوفرسايز الخامة بتاعته تقيلة ومريحة جداً في الصيف. الرسمة اللي في الضهر جودتها عالية جداً ومبتتأثرش بالغسيل. خدمة العملاء سريعة جداً على الواتساب."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ي</div>
+            <div class="author-meta">
+              <h4 class="author-name">يوسف أ.</h4>
+              <span class="author-location">الإسكندرية</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"اشتريت الكارجو الأخضر وبجد تحفة، الجيوب واسعة وعملية والاستايل بتاعه شيك قوي مع الهودي الأسود. التوصيل كان في يومين بس والتأكيد كان سريع."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ك</div>
+            <div class="author-meta">
+              <h4 class="author-name">كريم ش.</h4>
+              <span class="author-location">الجيزة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="tres-logo-container" id="footer-logo">
+            <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="32" r="8" />
+              <line x1="30" y1="46" x2="30" y2="80" />
+              <circle cx="50" cy="20" r="9" />
+              <line x1="50" y1="34" x2="50" y2="80" />
+              <circle cx="70" cy="32" r="8" />
+              <line x1="70" y1="46" x2="70" y2="80" />
+              <line x1="20" y1="80" x2="80" y2="80" />
+            </svg>
+            <span class="tres-logo-text">TRES<span>.</span></span>
+          </div>
+          <p class="footer-about-text">علامة تجارية مستقلة لأزياء الشارع تمثل الترابط والصداقة. تصاميم جرافيك مميزة وأقمشة قطنية ثقيلة تناسب أسلوبك العصري.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">التسوق</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html" class="footer-link">جميع القطع</a></li>
+            <li><a href="shop.html" class="footer-link">الهوديز</a></li>
+            <li><a href="shop.html" class="footer-link">التيشرتات</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">الدعم والمعلومات</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">سياسة الاستبدال والاسترجاع</a></li>
+            <li><a href="#" class="footer-link">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">انضم لعائلتنا</h4>
+          <p class="footer-newsletter-text">اشترك لتصلك إشعارات إطلاق دفعات الملابس القادمة (Drops) الحصرية للبراند.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('تم اشتراكك بنجاح في النشرة!'); this.reset();" id="form-newsletter">
+            <input type="email" placeholder="بريدك الإلكتروني" class="newsletter-input" required id="newsletter-email">
+            <button type="submit" class="newsletter-btn" id="btn-newsletter-submit">انضم</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 براند TRES لأزياء الشارع. جميع الحقوق محفوظة.</p>
+        <p>صنع بكل فخر وبأيدي أصدقاء في مصر 🇪🇬</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

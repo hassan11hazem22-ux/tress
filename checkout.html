@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="أدخل تفاصيل الشحن والطلب لتوليد رسالة الشراء التلقائية وإرسالها فوراً لخدمة عملاء Tres عبر واتساب وتجهيز طلبك للشحن.">
+  <title>تأكيد الطلب | TRES</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="page-checkout">
+
+  <!-- Header / Navigation -->
+  <header class="header" id="main-header">
+    <div class="container">
+      <div class="tres-logo-container" onclick="window.location.href='index.html'" id="header-logo">
+        <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="32" r="8" />
+          <line x1="30" y1="46" x2="30" y2="80" />
+          <circle cx="50" cy="20" r="9" />
+          <line x1="50" y1="34" x2="50" y2="80" />
+          <circle cx="70" cy="32" r="8" />
+          <line x1="70" y1="46" x2="70" y2="80" />
+          <line x1="20" y1="80" x2="80" y2="80" />
+        </svg>
+        <span class="tres-logo-text">TRES<span>.</span></span>
+      </div>
+      
+      <nav class="nav-menu" id="navigation-menu">
+        <a href="index.html" class="nav-link" id="nav-link-home">الرئيسية</a>
+        <a href="shop.html" class="nav-link" id="nav-link-shop">الكوليكشن</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="nav-btn theme-toggle-btn" id="btn-theme-toggle" aria-label="تغيير المظهر">🌓</button>
+        <a href="#" class="nav-btn cart-toggle-btn" id="btn-cart-toggle" aria-label="حقيبة التسوق">
+          👜
+          <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+        <button class="mobile-toggle" id="btn-mobile-menu" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Checkout Section -->
+  <section class="section" style="padding-top: 140px; border-bottom: var(--border-thick);" id="checkout-main-section">
+    <div class="container">
+      
+      <h1 style="font-size: 3rem; margin-bottom: 40px; font-family: var(--font-english-title); letter-spacing:-1px;" id="checkout-page-title">CHECKOUT</h1>
+      
+      <div class="checkout-layout" id="checkout-layout-container">
+        
+        <!-- Billing/Shipping details -->
+        <form class="checkout-form" id="checkout-form">
+          <div id="checkout-shipping-info">
+            <h2 class="checkout-section-title">
+              <span>📍</span> تفاصيل عنوان الشحن والتوصيل
+            </h2>
+            
+            <div class="form-group" style="margin-bottom: 20px;">
+              <label for="checkout-name" class="form-label">الاسم بالكامل *</label>
+              <input type="text" id="checkout-name" class="form-input" placeholder="الاسم الثلاثي للمستلم" required>
+            </div>
+            
+            <div class="form-group-row" style="margin-bottom: 20px;">
+              <div class="form-group">
+                <label for="checkout-phone" class="form-label">رقم الهاتف *</label>
+                <input type="tel" id="checkout-phone" class="form-input" placeholder="01xxxxxxxxx" required pattern="^01[0-2,5]{1}[0-9]{8}$" title="يرجى كتابة رقم هاتف مصري صحيح مكون من 11 رقماً">
+              </div>
+              <div class="form-group">
+                <label for="checkout-email" class="form-label">البريد الإلكتروني (اختياري)</label>
+                <input type="email" id="checkout-email" class="form-input" placeholder="yourname@domain.com">
+              </div>
+            </div>
+            
+            <div class="form-group-row" style="margin-bottom: 20px;">
+              <div class="form-group">
+                <label for="checkout-governorate" class="form-label">المحافظة *</label>
+                <select id="checkout-governorate" class="form-input" style="cursor:pointer;" required>
+                  <option value="cairo-giza">القاهرة والجيزة (50 ج.م)</option>
+                  <option value="alexandria">الإسكندرية (60 ج.م)</option>
+                  <option value="delta">محافظات الدلتا (70 ج.م)</option>
+                  <option value="canal-redsea">محافظات القناة والبحر الأحمر (85 ج.م)</option>
+                  <option value="upper-egypt">محافظات الصعيد (90 ج.م)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="checkout-address" class="form-label">العنوان بالتفصيل *</label>
+                <input type="text" id="checkout-address" class="form-input" placeholder="الشارع، رقم العمارة، الشقة، أو معالم مميزة قريبة" required>
+              </div>
+            </div>
+            
+            <div class="form-group" style="margin-bottom: 20px;">
+              <label for="checkout-notes" class="form-label">ملاحظات خاصة بالتوصيل (اختياري)</label>
+              <textarea id="checkout-notes" class="form-input" rows="3" placeholder="مثلاً: يرجى الاتصال قبل الوصول، أو تفضيل التوصيل مساءً"></textarea>
+            </div>
+          </div>
+
+          <div id="checkout-payment-info" style="margin-top: 20px;">
+            <h2 class="checkout-section-title">
+              <span>💬</span> طريقة إرسال الطلب والدفع
+            </h2>
+            <div class="value-item" style="text-align:right; padding: 25px; border-color: var(--accent-neon);">
+              <h3 style="font-size:1.15rem; color: var(--accent-neon); margin-bottom:8px; font-family:var(--font-arabic-body)">طلب مباشر وسريع عبر الواتساب</h3>
+              <p style="color:var(--text-secondary); font-size:0.9rem; line-height:1.6;">
+                بمجرد الضغط على زر "تأكيد وإرسال الطلب"، سيتم تنسيق كافة بيانات الشحن وحساب قيمة الشحن تلقائياً، وسيفتح الموقع تطبيق واتساب للمحادثة مع خدمة عملاء Tres لإرسال الرسالة الجاهزة بضغطة واحدة وتأكيد حجز قطعك.
+              </p>
+            </div>
+          </div>
+          
+          <button type="submit" style="display:none;" id="form-submit-hidden">Submit</button>
+        </form>
+        
+        <!-- Right Column: Order Summary -->
+        <aside class="order-summary-box" id="checkout-summary-box">
+          <h2 style="font-size: 1.6rem; margin-bottom: 24px; font-family: var(--font-english-title); letter-spacing:-1px;" id="order-summary-title">YOUR ORDER</h2>
+          
+          <!-- Summary items list -->
+          <div class="summary-items-list" id="checkout-summary-list">
+            <!-- Populated dynamically -->
+          </div>
+          
+          <!-- Promo Code -->
+          <div class="coupon-row" id="coupon-entry-row">
+            <input type="text" placeholder="كود الخصم (مثال: TRES20)" class="coupon-input" id="coupon-code-input" aria-label="كود الخصم">
+            <button type="button" class="btn btn-outline btn-coupon" id="btn-apply-coupon">تطبيق</button>
+          </div>
+          <div id="coupon-message" style="font-size:0.85rem; margin-top:-15px; margin-bottom:15px; font-weight:700;"></div>
+          
+          <!-- Breakdown -->
+          <div class="summary-breakdown" id="checkout-price-breakdown">
+            <div class="breakdown-row" id="row-subtotal">
+              <span>المجموع الفرعي:</span>
+              <span id="summary-subtotal">0 ج.م</span>
+            </div>
+            <div class="breakdown-row" id="row-shipping">
+              <span>مصاريف التوصيل والشحن:</span>
+              <span id="summary-shipping">50 ج.م</span>
+            </div>
+            <div class="breakdown-row discount" style="display: none;" id="summary-discount-row">
+              <span>خصم الكود:</span>
+              <span id="summary-discount">-0 ج.م</span>
+            </div>
+            
+            <div class="breakdown-total" style="margin-top:15px; padding-top:15px; border-top:1px solid var(--bg-tertiary);" id="row-total">
+              <span>الإجمالي الكلي:</span>
+              <span class="total-price" id="summary-total">0 ج.م</span>
+            </div>
+          </div>
+          
+          <button type="button" class="btn btn-primary btn-place-order" onclick="document.getElementById('form-submit-hidden').click();" id="btn-place-order">
+            تأكيد وإرسال الطلب عبر واتساب ⚡
+          </button>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer-container">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">حقيبة التسوق (<span class="cart-count">0</span>)</h3>
+      <button class="btn-close-cart" id="btn-close-cart-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    
+    <div class="cart-drawer-items" id="cart-drawer-items-list">
+      <!-- Items dynamically populated -->
+    </div>
+    
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span class="cart-subtotal-label">المجموع الفرعي:</span>
+        <span class="cart-subtotal-val" id="cart-drawer-subtotal">0 ج.م</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary cart-drawer-checkout-btn" id="btn-drawer-checkout">تأكيد المشتريات والدفع</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="tres-logo-container" id="footer-logo">
+            <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="32" r="8" />
+              <line x1="30" y1="46" x2="30" y2="80" />
+              <circle cx="50" cy="20" r="9" />
+              <line x1="50" y1="34" x2="50" y2="80" />
+              <circle cx="70" cy="32" r="8" />
+              <line x1="70" y1="46" x2="70" y2="80" />
+              <line x1="20" y1="80" x2="80" y2="80" />
+            </svg>
+            <span class="tres-logo-text">TRES<span>.</span></span>
+          </div>
+          <p class="footer-about-text">علامة تجارية مستقلة لأزياء الشارع تمثل الترابط والصداقة. تصاميم جرافيك مميزة وأقمشة قطنية ثقيلة تناسب أسلوبك العصري.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">التسوق</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html" class="footer-link">جميع القطع</a></li>
+            <li><a href="shop.html" class="footer-link">الهوديز</a></li>
+            <li><a href="shop.html" class="footer-link">التيشرتات</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">الدعم والمعلومات</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">سياسة الاستبدال والاسترجاع</a></li>
+            <li><a href="#" class="footer-link">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">انضم لعائلتنا</h4>
+          <p class="footer-newsletter-text">اشترك لتصلك إشعارات إطلاق دفعات الملابس القادمة (Drops) الحصرية للبراند.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('تم اشتراكك بنجاح في النشرة!'); this.reset();" id="form-newsletter">
+            <input type="email" placeholder="بريدك الإلكتروني" class="newsletter-input" required id="newsletter-email">
+            <button type="submit" class="newsletter-btn" id="btn-newsletter-submit">انضم</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 براند TRES لأزياء الشارع. جميع الحقوق محفوظة.</p>
+        <p>صنع بكل فخر وبأيدي أصدقاء في مصر 🇪🇬</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

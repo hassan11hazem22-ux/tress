@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تصفح مواصفات وأوزان ملابس Tres الفاخرة. قطن ثقيل، مقاسات أوفرسايز، وألوان عصرية. اطلب قطعتك الحصرية الآن عبر الواتساب.">
+  <title>تفاصيل القطعة | TRES</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="page-product">
+
+  <!-- Header / Navigation -->
+  <header class="header" id="main-header">
+    <div class="container">
+      <div class="tres-logo-container" onclick="window.location.href='index.html'" id="header-logo">
+        <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="32" r="8" />
+          <line x1="30" y1="46" x2="30" y2="80" />
+          <circle cx="50" cy="20" r="9" />
+          <line x1="50" y1="34" x2="50" y2="80" />
+          <circle cx="70" cy="32" r="8" />
+          <line x1="70" y1="46" x2="70" y2="80" />
+          <line x1="20" y1="80" x2="80" y2="80" />
+        </svg>
+        <span class="tres-logo-text">TRES<span>.</span></span>
+      </div>
+      
+      <nav class="nav-menu" id="navigation-menu">
+        <a href="index.html" class="nav-link" id="nav-link-home">الرئيسية</a>
+        <a href="shop.html" class="nav-link" id="nav-link-shop">الكوليكشن</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="nav-btn theme-toggle-btn" id="btn-theme-toggle" aria-label="تغيير المظهر">🌓</button>
+        <a href="#" class="nav-btn cart-toggle-btn" id="btn-cart-toggle" aria-label="حقيبة التسوق">
+          👜
+          <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+        <button class="mobile-toggle" id="btn-mobile-menu" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Detail Section -->
+  <section class="section" style="padding-top: 140px; border-bottom: var(--border-thick);" id="product-detail-section">
+    <div class="container">
+      
+      <a href="shop.html" style="display:inline-flex; align-items:center; gap:8px; margin-bottom:30px; font-size:0.95rem; color:var(--text-secondary); font-weight:700;">
+        ← العودة لجميع القطع
+      </a>
+
+      <div class="product-detail-layout" id="product-detail-layout-container">
+        
+        <!-- Gallery -->
+        <div class="detail-gallery" id="product-detail-gallery">
+          <div class="gallery-main" id="main-image-container">
+            <img src="" alt="" id="detail-main-img">
+          </div>
+          <div class="gallery-thumbnails" id="detail-thumbnails">
+            <!-- Thumbnails loaded dynamically -->
+          </div>
+        </div>
+        
+        <!-- Info & Controls -->
+        <div class="detail-info" id="product-detail-info">
+          
+          <div class="detail-category-rating" id="product-detail-meta">
+            <span class="product-category" id="detail-category">هوديز</span>
+            <div class="product-rating" id="product-detail-stars">
+              <span>★</span> <span id="detail-rating-val">4.9</span> <span style="color:var(--text-muted); font-size:0.85rem;" id="detail-reviews-count">(38 تقييم)</span>
+            </div>
+          </div>
+          
+          <h1 class="detail-title" id="detail-title">هودي Tres كلاسيك أوفرسايز</h1>
+          
+          <div class="detail-price" id="detail-price">1,600 ج.م</div>
+          
+          <p class="detail-desc" id="detail-desc">
+            هودي ثقيل بجيوب دافئة وقصة فضفاضة مهدلة الأكتاف (Oversized). منسوج من القطن الطبيعي الفخم بوزن 400 GSM ليوفر الدفء والمظهر المميز لأزياء الشارع العصرية.
+          </p>
+          
+          <!-- Colors -->
+          <div class="selector-group" id="detail-color-selector">
+            <span class="selector-label">اللون</span>
+            <div class="detail-color-swatches" id="detail-colors">
+              <!-- Swatches loaded dynamically -->
+            </div>
+          </div>
+          
+          <!-- Sizes -->
+          <div class="selector-group" id="detail-size-selector">
+            <div class="selector-label-row">
+              <span class="selector-label">المقاس (قصة فضفاضة / Oversized Fit)</span>
+              <span class="btn-size-guide" onclick="alert('دليل مقاسات الأوفرسايز (سنتيمتر):\nS: عرض الصدر 58، طول الكتف 21، الطول الكلي 71\nM: عرض الصدر 61، طول الكتف 22، الطول الكلي 73\nL: عرض الصدر 64، طول الكتف 23، الطول الكلي 75\nXL: عرض الصدر 67، طول الكتف 24، الطول الكلي 77\nXXL: عرض الصدر 70، طول الكتف 25، الطول الكلي 79\n\n* ملحوظة: اختر مقاسك المعتاد للحصول على مظهر أوفرسايز، أو مقاساً أصغر لمقاس مضبوط.')" id="btn-size-guide-link" style="color: var(--accent-neon); text-decoration: underline;">دليل مقاسات الأوفرسايز</span>
+            </div>
+            <div class="detail-sizes-grid" id="detail-sizes">
+              <!-- Sizes loaded dynamically -->
+            </div>
+          </div>
+          
+          <!-- Qty and Cart -->
+          <div class="buy-row" id="detail-buy-controls">
+            <div class="qty-selector" id="detail-qty-control">
+              <button class="qty-btn" onclick="changeDetailQty(-1)">-</button>
+              <input type="text" value="1" class="qty-input" id="detail-qty" readonly aria-label="الكمية">
+              <button class="qty-btn" onclick="changeDetailQty(1)">+</button>
+            </div>
+            
+            <button class="btn btn-primary btn-add-to-cart btn-flex" id="btn-add-to-cart">
+              <span>إضافة لحقيبة التسوق</span>
+            </button>
+          </div>
+          
+          <!-- Accordion Tabs -->
+          <div class="detail-tabs" id="product-detail-tabs">
+            
+            <!-- Fabric Details -->
+            <div class="tab-item active" id="tab-fabric">
+              <div class="tab-header">
+                <span class="tab-title">وزن وجودة النسيج (Heavyweight Cotton)</span>
+                <span class="tab-icon">▾</span>
+              </div>
+              <div class="tab-content" style="max-height: 120px;">
+                <div class="tab-content-inner">
+                  <p id="fabric-details">قطن مصري ثقيل 400 GSM معالج حرارياً ضد الانكماش</p>
+                  <p>النسيج منسوج بكثافة عالية ومبطن بطبقة فليت ناعمة جداً في الهوديات لمنحك الوقفة المثالية والراحة التامة والدفء طوال اليوم.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Care Details -->
+            <div class="tab-item" id="tab-care">
+              <div class="tab-header">
+                <span class="tab-title">تعليمات الغسيل للحفاظ على الطبعة والجودة</span>
+                <span class="tab-icon">▾</span>
+              </div>
+              <div class="tab-content">
+                <div class="tab-content-inner">
+                  <p>• اغسل القطعة مقلوبة بالداخل إلى الخارج (Inside Out) لحماية الطبعة والجرافيك.</p>
+                  <p>• استخدم غسيلاً بارداً (30 درجة مئوية) وتجنب تماماً استخدام المبيضات أو الكي المباشر على الطبعات.</p>
+                  <p>• يُفضل التجفيف الطبيعي مفروداً ولا تستخدم المجفف الحراري لضمان ثبات الأبعاد لأطول فترة ممكنة.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Shipping Details -->
+            <div class="tab-item" id="tab-shipping">
+              <div class="tab-header">
+                <span class="tab-title">التوصيل ومرونة الترجيع والاستبدال</span>
+                <span class="tab-icon">▾</span>
+              </div>
+              <div class="tab-content">
+                <div class="tab-content-inner">
+                  <p>• التوصيل يتم خلال 2-3 أيام عمل للقاهرة والجيزة والإسكندرية، و3-5 أيام عمل لباقي المحافظات المصرية.</p>
+                  <p>• نقوم بشحن طلبك وتأكيده معك فورياً عبر الواتساب لتعديل أو إضافة أي تفاصيل بسهولة وسرعة.</p>
+                  <p>• يمكنك استبدال أو إرجاع طلبك بكل سهولة وبأيدي مندوب الشحن فور استلام وفحص القطع وتجربتها في منزلك.</p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+      
+      <!-- Related products -->
+      <div style="margin-top: 100px;" id="related-products-section">
+        <h2 style="font-size: 2.2rem; margin-bottom: 40px; text-align: center; font-family: var(--font-english-title); letter-spacing:-1px;">YOU MAY ALSO LIKE</h2>
+        <div class="products-grid" id="related-products-grid">
+          <!-- Dynamically loaded -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer-container">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">حقيبة التسوق (<span class="cart-count">0</span>)</h3>
+      <button class="btn-close-cart" id="btn-close-cart-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    
+    <div class="cart-drawer-items" id="cart-drawer-items-list">
+      <!-- Items dynamically populated -->
+    </div>
+    
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span class="cart-subtotal-label">المجموع الفرعي:</span>
+        <span class="cart-subtotal-val" id="cart-drawer-subtotal">0 ج.م</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary cart-drawer-checkout-btn" id="btn-drawer-checkout">تأكيد المشتريات والدفع</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="tres-logo-container" id="footer-logo">
+            <svg class="tres-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="32" r="8" />
+              <line x1="30" y1="46" x2="30" y2="80" />
+              <circle cx="50" cy="20" r="9" />
+              <line x1="50" y1="34" x2="50" y2="80" />
+              <circle cx="70" cy="32" r="8" />
+              <line x1="70" y1="46" x2="70" y2="80" />
+              <line x1="20" y1="80" x2="80" y2="80" />
+            </svg>
+            <span class="tres-logo-text">TRES<span>.</span></span>
+          </div>
+          <p class="footer-about-text">علامة تجارية مستقلة لأزياء الشارع تمثل الترابط والصداقة. تصاميم جرافيك مميزة وأقمشة قطنية ثقيلة تناسب أسلوبك العصري.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">التسوق</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html" class="footer-link">جميع القطع</a></li>
+            <li><a href="shop.html" class="footer-link">الهوديز</a></li>
+            <li><a href="shop.html" class="footer-link">التيشرتات</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">الدعم والمعلومات</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">سياسة الاستبدال والاسترجاع</a></li>
+            <li><a href="#" class="footer-link">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">انضم لعائلتنا</h4>
+          <p class="footer-newsletter-text">اشترك لتصلك إشعارات إطلاق دفعات الملابس القادمة (Drops) الحصرية للبراند.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('تم اشتراكك بنجاح في النشرة!'); this.reset();" id="form-newsletter">
+            <input type="email" placeholder="بريدك الإلكتروني" class="newsletter-input" required id="newsletter-email">
+            <button type="submit" class="newsletter-btn" id="btn-newsletter-submit">انضم</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 براند TRES لأزياء الشارع. جميع الحقوق محفوظة.</p>
+        <p>صنع بكل فخر وبأيدي أصدقاء في مصر 🇪🇬</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
